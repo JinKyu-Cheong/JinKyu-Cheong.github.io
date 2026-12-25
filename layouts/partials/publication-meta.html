@@ -1,0 +1,15 @@
+{{ with .page.Params.authors }}
+<p class="post-meta">{{ delimit . ", " | markdownify }}</p>
+{{ end }}
+{{ with .page.Params.journal }}
+<p class="post-meta">
+  <em>{{ . }}</em> ({{ $.page.Params.year }})
+  {{ if $.page.Params.preprint }}<span class="pub-badge first">Preprint</span>{{ end }}
+  {{ if $.page.Params.cofirst }}<span class="pub-badge cofirst">Co-first author</span>{{ end }}
+  {{ if $.showLinks }}
+    {{ with $.page.Params.doi }} · <a href="https://doi.org/{{ . }}">DOI</a>{{ end }}
+    {{ with $.page.Params.pubmed }} · <a href="https://pubmed.ncbi.nlm.nih.gov/{{ . }}/">PubMed</a>{{ end }}
+  {{ end }}
+  {{ with $.page.Params.correction }} · <a href="https://doi.org/{{ . }}">Author correction</a>{{ end }}
+</p>
+{{ end }}

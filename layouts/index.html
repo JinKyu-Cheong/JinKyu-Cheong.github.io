@@ -125,7 +125,7 @@
             <time>{{ .Date.Format "January 2006" }}</time>
           </div>
           <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-          <p class="preview-summary">{{ .Params.summary }}</p>
+          <p class="preview-summary">{{ .RawSummary }}</p>
           <a href="{{ .RelPermalink }}" class="read-more">Read more &rarr;</a>
         </div>
       </div>

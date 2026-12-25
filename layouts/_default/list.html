@@ -6,8 +6,7 @@
     {{ range .Pages }}
     <article class="post-card">
       <h2><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
-      {{ if .Params.authors }}<p class="post-meta">{{ delimit .Params.authors ", " }}</p>{{ end }}
-      {{ if .Params.journal }}<p class="post-meta"><em>{{ .Params.journal }}</em> ({{ .Params.year }})</p>{{ end }}
+      {{ partial "publication-meta.html" (dict "page" . "showLinks" true) }}
       {{ if .Summary }}<p>{{ .Summary }}</p>{{ end }}
     </article>
     {{ end }}

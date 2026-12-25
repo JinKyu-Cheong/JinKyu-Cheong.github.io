@@ -21,3 +21,5 @@ hierarchy — from stem cells through committed progenitors to mature monocytes.
 Using bone marrow chimera models, I demonstrated that colitis-primed progenitors
 autonomously amplify pathogenic inflammation, and that anti-TNF therapy can normalize
 these altered programs.
+
+Jiang C, **Cheong JG** et al. *bioRxiv* preprint (2026) · [DOI](https://doi.org/10.64898/2026.12.02.770946)
