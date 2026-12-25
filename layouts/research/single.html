@@ -9,12 +9,12 @@
 
     <div class="research-single-meta">
       {{ with .Params.tag }}<span class="research-single-tag">{{ . }}</span>{{ end }}
-      <time>{{ .Date.Format "January 2006" }}</time>
+      <span>{{ .Params.period | default (.Date.Format "January 2006") }}</span>
     </div>
 
     {{ with .Params.thumbnail }}
     <div class="research-hero-img">
-      <img src="{{ . }}" alt="{{ $.Title }}" />
+      <img src="{{ . }}" alt="{{ $.Params.illustration }}" width="640" height="640" />
     </div>
     {{ end }}
 

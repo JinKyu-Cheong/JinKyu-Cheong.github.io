@@ -1,22 +1,29 @@
 ---
-title: "Epigenetic Priming in Immune-Related Adverse Events"
-date: 2025-02-01
-thumbnail: "/images/research/ici-colitis.png"
-tag: "K99 Project · MSKCC"
+title: "Innate Immune Memory in Checkpoint Inhibitor Colitis"
+date: 2025-03-01
+thumbnail: "/images/research/ici-colitis.jpg"
+illustration: "A therapeutic antibody above the intestinal lining and nearby immune cells."
+tag: "EIO Scholars Program · MSK"
+period: "2025–2026"
 summary: >
-  Immune checkpoint inhibitor (ICI) therapy has transformed cancer treatment, but up to 40%
-  of patients develop immune-related adverse events such as colitis. My ongoing research
-  investigates whether pre-existing epigenetic states in HSPCs can predict susceptibility.
+  Why do some patients develop enterocolitis during cancer immunotherapy?
+  I study whether differences in blood progenitors and myeloid cells
+  are detectable before checkpoint blockade begins.
 weight: 3
 ---
 
-Immune checkpoint inhibitor (ICI) therapy has transformed cancer treatment, but up to 40%
-of patients develop immune-related adverse events such as colitis.
+Some patients develop enterocolitis during immune checkpoint blockade.
+In the Niec Lab at Memorial Sloan Kettering, I study whether the immune
+cells that supply the intestine differ between patients who later develop
+enterocolitis and those who do not.
 
-My ongoing research investigates whether pre-existing epigenetic states in HSPCs can predict
-susceptibility to ICI-associated colitis. By integrating longitudinal patient cohorts,
-single-cell multi-omics, and murine models, I aim to define how interferon-driven
-hematopoietic memory reprograms both immune and epithelial compartments.
+I use single-cell profiles of gene expression and chromatin accessibility
+to compare blood stem and progenitor cells, monocytes and other myeloid
+cells before and during immunotherapy. I am particularly interested in
+whether prior exposure to interferon-γ shapes how these cells respond
+to checkpoint blockade.
 
-A key goal is understanding how therapeutic interventions remodel these programs while
-preserving anti-tumor immunity.
+I also compare blood samples collected before and after treatment for
+enterocolitis to ask which inflammatory changes resolve and which persist.
+
+This project received support from the [Center for Experimental Immuno-Oncology Scholars Program](https://www.mskcc.org/research-programs/experimental-immuno-oncology/eio-scholars-program/current-scholars) at MSK.

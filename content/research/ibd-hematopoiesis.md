@@ -1,7 +1,8 @@
 ---
 title: "Inflammatory Hematopoiesis in Intestinal Disease"
 date: 2025-01-15
-thumbnail: "/images/research/ibd-hematopoiesis.png"
+thumbnail: "/images/research/ibd-hematopoiesis.jpg"
+illustration: "A stylized colon surrounding blood progenitors and red blood cells."
 tag: "Postdoc · Niec Lab, MSKCC"
 summary: >
   Building on the framework of durable hematopoietic reprogramming, my current work

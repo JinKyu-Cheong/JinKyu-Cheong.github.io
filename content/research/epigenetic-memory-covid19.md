@@ -1,7 +1,8 @@
 ---
 title: "Epigenetic Memory of Infection in Innate Immune Cells"
 date: 2023-07-20
-thumbnail: "/images/research/covid-epigenetics.png"
+thumbnail: "/images/research/covid-epigenetics.jpg"
+illustration: "A coronavirus particle beside a monocyte with a strand of chromatin in its nucleus."
 tag: "Ph.D. · Josefowicz Lab, Weill Cornell"
 summary: >
   Severe infections can leave lasting imprints on the immune system beyond adaptive immunity.

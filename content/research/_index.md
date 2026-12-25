@@ -2,6 +2,6 @@
 title: "Research"
 ---
 
-My research focuses on understanding how inflammatory experiences are durably encoded
-in hematopoietic stem and progenitor cells (HSPCs), and how this epigenetic memory
-shapes immune output in health and disease.
+I study how inflammation changes the blood stem and progenitor cells that
+replenish the immune system. My work asks how long these changes last and
+how they shape the response to later injury in the gut and other tissues.
